@@ -1,0 +1,1 @@
+V3 — Décompresser puis ouvrir index.html. Sur GitHub, déposer index.html, style.css et le dossier assets à la racine du dépôt. Settings > Pages > Deploy from a branch > main > / (root) > Save. La vidéo est compressée pour le dépôt via navigateur. SoundCloud : lien externe en attendant le code Embed. Le domaine personnalisé sera configuré ultérieurement.
